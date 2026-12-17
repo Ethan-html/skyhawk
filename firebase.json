@@ -1,7 +1,11 @@
 {
   "hosting": {
     "public": "public",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
     "redirects": [
       {
         "source": "/",
@@ -12,13 +16,22 @@
         "source": "/photos",
         "destination": "https://photos.skyhawk-cap.org",
         "type": 301
+      },
+      {
+        "source": "/admin",
+        "destination": "https://portal.skyhawk-cap.org/admin",
+        "type": 302
       }
     ],
-
     "headers": [
       {
         "source": "/assets/js/config.js",
-        "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }]
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
       },
       {
         "source": "/assets/**",
@@ -58,23 +71,70 @@
       }
     ],
     "rewrites": [
-      { "source": "/health", "destination": "/health.json" },
-      { "source": "/login", "destination": "/login.html" },
-      { "source": "/member", "destination": "/member.html" },
-      { "source": "/memberpage", "destination": "/memberpage.html" },
-      { "source": "/changelog", "destination": "/changelog/index.html" },
-      { "source": "/dev", "destination": "/changelog/index.html" },
-      { "source": "/form", "destination": "/form.html" },
-      { "source": "/calldown", "destination": "/form.html" },
-      { "source": "/404", "destination": "/404.html" },
-      { "source": "/cpt", "destination": "/cpt.html" },
-      { "source": "/admin", "destination": "https://admin.skyhawk-cap.org/" },
-      { "source": "/signature", "destination": "/signature.html" },
-      { "source": "/ribbon", "destination": "/ribbon.html" },
-      { "source": "/googleform", "destination": "/googleform.html" },
-      { "source": "/app-info", "destination": "/app-info.html" },
-      { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
-      { "source": "**", "destination": "/404" }
+      {
+        "source": "/health",
+        "destination": "/health.json"
+      },
+      {
+        "source": "/login",
+        "destination": "/login.html"
+      },
+      {
+        "source": "/member",
+        "destination": "/member.html"
+      },
+      {
+        "source": "/memberpage",
+        "destination": "/memberpage.html"
+      },
+      {
+        "source": "/changelog",
+        "destination": "/changelog/index.html"
+      },
+      {
+        "source": "/dev",
+        "destination": "/changelog/index.html"
+      },
+      {
+        "source": "/form",
+        "destination": "/form.html"
+      },
+      {
+        "source": "/calldown",
+        "destination": "/form.html"
+      },
+      {
+        "source": "/404",
+        "destination": "/404.html"
+      },
+      {
+        "source": "/cpt",
+        "destination": "/cpt.html"
+      },
+      {
+        "source": "/signature",
+        "destination": "/signature.html"
+      },
+      {
+        "source": "/ribbon",
+        "destination": "/ribbon.html"
+      },
+      {
+        "source": "/googleform",
+        "destination": "/googleform.html"
+      },
+      {
+        "source": "/app-info",
+        "destination": "/app-info.html"
+      },
+      {
+        "source": "/privacy-policy",
+        "destination": "/privacy-policy.html"
+      },
+      {
+        "source": "**",
+        "destination": "/404"
+      }
     ]
   }
 }

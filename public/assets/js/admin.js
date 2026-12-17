@@ -8,7 +8,7 @@
     keys = keys.slice(-secret.length);
 
     if (keys.join("") === secret) {
-      window.location.href = "https://admin.skyhawk-cap.org/";
+      window.location.href = "https://portal.skyhawk-cap.org/admin";
     }
   });
 
@@ -23,7 +23,7 @@
     let pressTimer;
 
     const goAdmin = () => {
-      window.location.href = "https://admin.skyhawk-cap.org/";
+      window.location.href = "https://portal.skyhawk-cap.org/admin";
     };
 
     const startPress = (e) => {
